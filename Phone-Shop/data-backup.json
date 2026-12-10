@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 15 Pro Max",
+    "price": 1199,
+    "screen": "6.7 inch OLED, 120Hz",
+    "blackCamera": "48MP + 12MP + 12MP",
+    "frontCamera": "12MP",
+    "img": "asset/img/iphone-15-pro-max.jpg",
+    "desc": "Khung titan, chip A17 Pro, quay video ProRes.",
+    "type": "iphone"
+  },
+  {
+    "id": "2",
+    "name": "iPhone 15",
+    "price": 799,
+    "screen": "6.1 inch OLED",
+    "blackCamera": "48MP + 12MP",
+    "frontCamera": "12MP",
+    "img": "asset/img/iphone-15.jpg",
+    "desc": "Dynamic Island, cổng USB-C, camera 48MP.",
+    "type": "iphone"
+  },
+  {
+    "id": "3",
+    "name": "iPhone 14",
+    "price": 699,
+    "screen": "6.1 inch OLED",
+    "blackCamera": "12MP + 12MP",
+    "frontCamera": "12MP",
+    "img": "asset/img/iphone-14.jpg",
+    "desc": "Chip A15 Bionic, phát hiện va chạm, pin bền.",
+    "type": "iphone"
+  },
+  {
+    "id": "4",
+    "name": "iPhone 13 mini",
+    "price": 599,
+    "screen": "5.4 inch OLED",
+    "blackCamera": "12MP + 12MP",
+    "frontCamera": "12MP",
+    "img": "asset/img/iphone-13-mini.jpg",
+    "desc": "Nhỏ gọn, mạnh mẽ, phù hợp một tay.",
+    "type": "iphone"
+  },
+  {
+    "id": "5",
+    "name": "Samsung Galaxy S24 Ultra",
+    "price": 1299,
+    "screen": "6.8 inch Dynamic AMOLED 2X",
+    "blackCamera": "200MP + 50MP + 12MP + 10MP",
+    "frontCamera": "12MP",
+    "img": "asset/img/samsung-galaxy-s24-ultra.jpg",
+    "desc": "Bút S Pen, Galaxy AI, zoom quang 5x.",
+    "type": "samsung"
+  },
+  {
+    "id": "6",
+    "name": "Samsung Galaxy S24",
+    "price": 899,
+    "screen": "6.2 inch Dynamic AMOLED 2X",
+    "blackCamera": "50MP + 12MP + 10MP",
+    "frontCamera": "12MP",
+    "img": "asset/img/samsung-galaxy-s24.jpg",
+    "desc": "Nhỏ gọn, hiệu năng cao, tích hợp Galaxy AI.",
+    "type": "samsung"
+  },
+  {
+    "id": "7",
+    "name": "Samsung Galaxy Z Flip5",
+    "price": 999,
+    "screen": "6.7 inch gập AMOLED",
+    "blackCamera": "12MP + 12MP",
+    "frontCamera": "10MP",
+    "img": "asset/img/samsung-galaxy-z-flip5.jpg",
+    "desc": "Thiết kế gập vỏ sò, màn hình phụ Flex Window.",
+    "type": "samsung"
+  },
+  {
+    "id": "8",
+    "name": "Samsung Galaxy A54",
+    "price": 449,
+    "screen": "6.4 inch Super AMOLED",
+    "blackCamera": "50MP + 12MP + 5MP",
+    "frontCamera": "32MP",
+    "img": "asset/img/samsung-galaxy-a54.jpg",
+    "desc": "Tầm trung đáng tiền, kháng nước IP67.",
+    "type": "samsung"
+  }
+]

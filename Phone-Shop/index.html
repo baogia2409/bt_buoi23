@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phone Shop</title>
+  <link rel="stylesheet" href="asset/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Phone Shop</a>
+      <nav class="nav">
+        <a href="index.html" class="active">Trang chủ</a>
+        <a href="admin/view/admin.html">Admin</a>
+        <button class="btn btn--primary" onclick="toggleCart()">🛒 Giỏ hàng (<span id="cartCount">0</span>)</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="toolbar">
+      <h2>Danh sách sản phẩm</h2>
+      <select id="selType" onchange="filterProducts()">
+        <option value="all">Tất cả</option>
+        <option value="samsung">Samsung</option>
+        <option value="iphone">iPhone</option>
+      </select>
+    </div>
+    <div id="productList" class="product-grid"></div>
+  </main>
+
+  <!-- Giỏ hàng -->
+  <aside id="cartDrawer" class="cart">
+    <div class="cart__head">
+      <h3>Giỏ hàng</h3>
+      <button class="btn btn--sm" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr><th>Ảnh</th><th>Tên</th><th>Giá</th><th>Số lượng</th><th>Thành tiền</th><th></th></tr>
+        </thead>
+        <tbody id="cartBody"></tbody>
+      </table>
+    </div>
+    <div class="cart__foot">
+      <p>Tổng tiền: <strong id="cartTotal">$0</strong></p>
+      <button class="btn btn--primary" onclick="checkout()">Thanh toán</button>
+    </div>
+  </aside>
+
+  <footer class="footer">© Phone Shop – Bài tập lớn JS</footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.6.8/axios.min.js"></script>
+  <script src="asset/js/config.js"></script>
+  <script src="customer/model/Product.js"></script>
+  <script src="customer/model/CartItem.js"></script>
+  <script src="customer/services/productService.js"></script>
+  <script src="customer/view/ui.js"></script>
+  <script src="customer/controller/main.js"></script>
+</body>
+</html>

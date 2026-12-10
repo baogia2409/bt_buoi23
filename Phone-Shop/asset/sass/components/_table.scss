@@ -1,0 +1,12 @@
+@use "../abstracts/variables" as *;
+
+.table-wrap { background: $card; border-radius: $radius; box-shadow: $shadow; overflow-x: auto; }
+
+.table {
+  width: 100%; border-collapse: collapse; font-size: 14px;
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid $border; vertical-align: middle; }
+  th { background: #f9fafb; font-weight: 600; }
+  .thumb { width: 52px; height: 52px; object-fit: contain; }
+  .desc-cell { max-width: 220px; color: $muted; }
+  .actions { white-space: nowrap; }
+}

@@ -1,0 +1,11 @@
+@use "../abstracts/variables" as *;
+
+.modal {
+  position: fixed; inset: 0; background: rgba(0, 0, 0, 0.45);
+  display: none; align-items: center; justify-content: center; z-index: 200; padding: 16px;
+
+  &.open { display: flex; }
+  &__box { background: $card; border-radius: $radius; width: min(520px, 100%); max-height: 92vh; overflow: auto; padding: 20px; }
+  &__head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+  &__foot { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+}

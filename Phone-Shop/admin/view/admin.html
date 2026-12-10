@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phone Shop – Quản trị</title>
+  <link rel="stylesheet" href="../../asset/css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="admin.html" class="logo">🛠️ Phone Shop – Admin</a>
+      <nav class="nav">
+        <a href="../../index.html">← Về trang khách hàng</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="apiWarning" class="warning" style="display:none">
+      Chưa cấu hình API. Mở <code>asset/js/config.js</code> và dán link MockAPI vào <code>API_URL</code>.
+    </div>
+
+    <div class="toolbar">
+      <h2>Quản lý sản phẩm</h2>
+      <div class="toolbar__tools">
+        <input id="searchInput" type="text" placeholder="🔍 Tìm theo tên..." oninput="applyView()" />
+        <select id="sortPrice" onchange="applyView()">
+          <option value="">Sắp xếp theo giá</option>
+          <option value="desc">Giá: lớn → bé</option>
+          <option value="asc">Giá: bé → lớn</option>
+        </select>
+        <button class="btn btn--primary" onclick="openAddModal()">+ Thêm sản phẩm</button>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>ID</th><th>Ảnh</th><th>Tên</th><th>Giá</th><th>Loại</th>
+            <th>Màn hình</th><th>Camera sau / trước</th><th>Mô tả</th><th>Thao tác</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <!-- Modal thêm / sửa -->
+  <div id="modal" class="modal">
+    <div class="modal__box">
+      <div class="modal__head">
+        <h3 id="modalTitle">Thêm sản phẩm</h3>
+        <button class="btn btn--sm" onclick="closeModal()">✕</button>
+      </div>
+      <div class="form">
+        <label>Tên sản phẩm
+          <input id="pName" type="text" /><span class="error" id="err-name"></span></label>
+        <label>Giá
+          <input id="pPrice" type="text" /><span class="error" id="err-price"></span></label>
+        <label>Màn hình
+          <input id="pScreen" type="text" /><span class="error" id="err-screen"></span></label>
+        <label>Camera sau
+          <input id="pBlackCamera" type="text" /><span class="error" id="err-blackCamera"></span></label>
+        <label>Camera trước
+          <input id="pFrontCamera" type="text" /><span class="error" id="err-frontCamera"></span></label>
+        <label>Link hình ảnh
+          <input id="pImg" type="text" /><span class="error" id="err-img"></span></label>
+        <label>Loại
+          <select id="pType">
+            <option value="">-- Chọn loại --</option>
+            <option value="samsung">samsung</option>
+            <option value="iphone">iphone</option>
+          </select><span class="error" id="err-type"></span></label>
+        <label>Mô tả
+          <textarea id="pDesc" rows="3"></textarea><span class="error" id="err-desc"></span></label>
+      </div>
+      <div class="modal__foot">
+        <button class="btn" onclick="closeModal()">Hủy</button>
+        <button class="btn btn--primary" onclick="saveProduct()">Lưu</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.6.8/axios.min.js"></script>
+  <script src="../../asset/js/config.js"></script>
+  <script src="../model/Product.js"></script>
+  <script src="../services/productService.js"></script>
+  <script src="../controller/validation.js"></script>
+  <script src="../view/ui.js"></script>
+  <script src="../controller/admin.js"></script>
+</body>
+</html>

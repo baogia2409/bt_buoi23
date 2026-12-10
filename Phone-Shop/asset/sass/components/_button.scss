@@ -1,0 +1,12 @@
+@use "../abstracts/variables" as *;
+
+.btn {
+  border: 1px solid $border; background: $card; color: $text;
+  padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 14px;
+  transition: 0.15s;
+
+  &:hover { background: $bg; }
+  &--primary { background: $primary; border-color: $primary; color: #fff; &:hover { background: $primary-dark; } }
+  &--danger { background: $danger; border-color: $danger; color: #fff; &:hover { background: #b91c1c; } }
+  &--sm { padding: 4px 10px; font-size: 13px; }
+}
